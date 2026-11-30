@@ -116,7 +116,7 @@ Normalize our dataset.
 
 # Program:
 
-```pyhton
+```python
 import pandas as pd
 
 import sklearn
