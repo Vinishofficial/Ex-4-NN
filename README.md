@@ -185,7 +185,8 @@ print(confusion_matrix(y_test,predictions))
 print(classification_report(y_test,predictions))
 ```
 <H3>Output:</H3>
-<img width="642" height="645" alt="image" src="https://github.com/user-attachments/assets/82cace6e-5125-49df-8e36-b6cd4fb1e693" />
+<img width="660" height="297" alt="image" src="https://github.com/user-attachments/assets/90133faf-db2a-45f8-9245-bde9410e2c72" />
+
 
 
 <H3>Result:</H3>
